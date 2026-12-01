@@ -1,0 +1,6 @@
+{
+  "name": "架空自治体要覧生成所",
+  "description": "名前を入力するだけでAIが架空の市町村の市町村章、人口データ・変遷、地図、特色、鉄道、歴史、観光名所を自動生成する自治体アーカイブ・ジェネレーター",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
